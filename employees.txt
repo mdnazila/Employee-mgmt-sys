@@ -1,1 +1,1 @@
-ID: 104, Name: Sony Patel, Role: Cloud developer
+ID: 104, Name: Sony Patel, Role: CI/CD Developer
